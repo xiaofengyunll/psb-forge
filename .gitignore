@@ -1,0 +1,5 @@
+# production
+/target
+
+# material
+/素材/**
